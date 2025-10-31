@@ -1,0 +1,19 @@
+{
+  "version": "36.0.0",
+  "files": {
+    "24836cc61d9c67729828de3a956da830e45b4d0bfaa7488215c055c383eb2df6": {
+      "source": {
+        "path": "StorageStack.template.json",
+        "packaging": "file"
+      },
+      "destinations": {
+        "current_account-current_region": {
+          "bucketName": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}",
+          "objectKey": "24836cc61d9c67729828de3a956da830e45b4d0bfaa7488215c055c383eb2df6.json",
+          "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-file-publishing-role-${AWS::AccountId}-${AWS::Region}"
+        }
+      }
+    }
+  },
+  "dockerImages": {}
+}
